@@ -1,13 +1,16 @@
-package org.example;
+package com.yahzo.exchangeproxy;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
 @EnableScheduling
-public class Main {
+@ConfigurationPropertiesScan
+public class ExchangeProxyApplication {
+
     public static void main(String[] args) {
-        SpringApplication.run(Main.class, args);
+        SpringApplication.run(ExchangeProxyApplication.class, args);
     }
 }
